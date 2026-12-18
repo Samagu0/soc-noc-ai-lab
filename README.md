@@ -15,7 +15,7 @@ Objectif : apprendre la supervision réseau et la détection d'incidents, docume
 4. Offre pilote PME : audit de base, supervision de disponibilité, alertes, rapport mensuel
 
 ## Incidents du portfolio
-- [ ] 01 — Force brute sur un compte
+- [x] 01 — Force brute sur un compte
 - [ ] 02 — Phishing et pièce jointe malveillante
 - [ ] 03 — Panne réseau : DNS, passerelle, saturation
 - [ ] 04 — Comportement suspect : connexions et DNS anormaux
