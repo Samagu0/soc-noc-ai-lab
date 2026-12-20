@@ -18,7 +18,7 @@ Objectif : apprendre la supervision réseau et la détection d'incidents, docume
 - [x] 01 — Force brute sur un compte
 - [x] 02 — Phishing et pièce jointe malveillante
 - [x] 03 — Panne réseau : DNS, passerelle, saturation
-- [ ] 04 — Comportement suspect : connexions et DNS anormaux
+- [x] 04 — Comportement suspect : connexions et DNS anormaux
 - [ ] 05 — Service indisponible et alertes de disponibilité
 
 ## Règles
