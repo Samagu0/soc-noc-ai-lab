@@ -20,6 +20,7 @@ Objectif : apprendre la supervision réseau et la détection d'incidents, docume
 - [x] 03 — Panne réseau : DNS, passerelle, saturation
 - [x] 04 — Comportement suspect : connexions et DNS anormaux
 - [x] 05 — Service indisponible et alertes de disponibilité
+- [x] 06 — VPN WireGuard et accès distant sécurisé (simulation)
 
 ## Règles
 - Autorisation écrite avant tout travail chez un client
